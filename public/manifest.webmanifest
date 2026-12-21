@@ -1,0 +1,21 @@
+{
+  "name": "جدول الإذاعة المدرسية — Sallam Private School",
+  "short_name": "جدول الإذاعة",
+  "description": "إنشاء وتعديل جدول الإذاعة المدرسية الشهري وحفظه بصيغة Word أو PDF",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#eef2f8",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
